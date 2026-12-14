@@ -1,5 +1,20 @@
-# Algorithm
-This is an auto push repository for Baekjoon Online Judge created with [BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub).
+# Algorithm | Java & SQL Problem Solving
+
+알고리즘 문제 풀이와 SQL 학습 기록입니다. 플랫폼별 제출 코드를 보관하며, 자료구조와 문제 해결 방법을 복습하는 용도로 사용합니다.
+
+| Platform | Solutions |
+| --- | --- |
+| Baekjoon | [백준](백준) |
+| Programmers | [프로그래머스](프로그래머스) |
+| SWEA | [SWEA](SWEA) |
+| LeetCode | [LeetCode](LeetCode) |
+| CodeTree | [CodeTree](CodeTree) |
+
+일부 문제 풀이는 [BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub)를 통해 자동 기록됩니다.
+
+## Generated Topic Index
+
+아래는 기존 자동 생성 인덱스입니다. 이전 저장 구조를 참조하는 링크가 포함될 수 있으므로 현재 풀이는 위 플랫폼별 디렉터리를 우선 확인해 주세요.
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
